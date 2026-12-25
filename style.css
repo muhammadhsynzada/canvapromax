@@ -1,0 +1,66 @@
+:root {
+  --accent: #5b2be0;
+}
+
+section {
+  scroll-margin-top: 16px;
+}
+
+.hero {
+  background-color: var(--accent);
+  padding: 96px 0;
+}
+
+.hero h1 {
+  font-size: 44px;
+  animation-name: show;
+  animation-duration: 1000ms;
+}
+
+@keyframes show {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.btn-primary {
+  --bs-btn-bg: #5b2be0;
+  --bs-btn-border-color: #5b2be0;
+  --bs-btn-hover-bg: #43199f;
+  --bs-btn-hover-border-color: #43199f;
+}
+
+.card {
+  transition: transform 300ms;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+.photo {
+  width: 160px;
+  height: 160px;
+  border: 2px dashed var(--accent);
+  border-radius: 80px;
+  object-fit: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.price-table th,
+.price-table td {
+  border: 1px solid #cccccc;
+  padding: 12px;
+}
+
+#orderList li {
+  padding: 8px;
+  overflow-wrap: anywhere;
+}
+
+.done {
+  text-decoration: line-through;
+  color: gray;
+}
+

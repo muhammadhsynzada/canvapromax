@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CanvaProMax | Software Company</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg bg-dark" data-bs-theme="dark">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">CanvaProMax</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+          aria-controls="menu" aria-expanded="false" aria-label="Menyunu aç">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <div class="d-flex flex-wrap gap-3 ms-auto">
+            <a class="nav-link text-white" href="#about">Haqqımızda</a>
+            <a class="nav-link text-white" href="#services">Xidmətlər</a>
+            <a class="nav-link text-white" href="#projects">Layihələr</a>
+            <a class="nav-link text-white" href="#team">Komanda</a>
+            <a class="nav-link text-white" href="#prices">Qiymətlər</a>
+            <a class="nav-link text-white" href="#order">Sifariş</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero text-center text-white">
+      <div class="container">
+        <h1 class="fw-bold mb-3">İdeyanızı proqrama çeviririk</h1>
+        <p class="mb-4">CanvaProMax veb saytlar, mobil tətbiqlər və dizayn hazırlayan proqram şirkətidir.</p>
+        <a href="#order" class="btn btn-light btn-lg">Layihə sifariş et</a>
+      </div>
+    </section>
+
+    <section id="about" class="container py-5">
+      <div class="row g-4">
+        <div class="col-12 col-md-6">
+          <h2 class="mb-3">Haqqımızda</h2>
+          <p>CanvaProMax kiçik bizneslər, kurslar və yeni layihələr üçün proqram həlləri hazırlayan komandadır.</p>
+          <p class="mb-0">Məqsədimiz istifadəsi asan, telefonda və kompüterdə rahat açılan məhsullar qurmaqdır.</p>
+        </div>
+        <div class="col-12 col-md-6">
+          <div class="bg-light border rounded shadow-sm p-3 h-100">
+            <h3 class="h4">İstifadə etdiyimiz texnologiyalar</h3>
+            <dl class="mb-0">
+              <dt>HTML və CSS</dt><dd>Səhifənin quruluşu və görünüşü.</dd>
+              <dt>JavaScript və jQuery</dt><dd>Klik, forma və digər hadisələr.</dd>
+              <dt>Bootstrap</dt><dd class="mb-0">Responsiv kartlar, menyu və düymələr.</dd>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="container py-5">
+      <h2 class="text-center mb-4">Xidmətlərimiz</h2>
+      <div class="row g-3" id="serviceList">
+        <div class="col-12 col-md-4">
+          <article class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h3 class="h4">Veb sayt</h3>
+              <p class="card-text">Şirkət, mağaza və kurs saytları.</p>
+              <button class="btn btn-outline-primary" type="button" data-bs-toggle="collapse"
+                data-bs-target="#details0" aria-expanded="false" aria-controls="details0">Ətraflı</button>
+              <div class="collapse mt-3" id="details0">
+                <ul class="mb-0">
+                  <li>Responsiv dizayn</li>
+                  <li>Sifariş forması</li>
+                  <li>Bootstrap səhifələri</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-md-4">
+          <article class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h3 class="h4">Mobil tətbiq</h3>
+              <p class="card-text">Telefon üçün rahat tətbiqlər.</p>
+              <button class="btn btn-outline-primary" type="button" data-bs-toggle="collapse"
+                data-bs-target="#details1" aria-expanded="false" aria-controls="details1">Ətraflı</button>
+              <div class="collapse mt-3" id="details1">
+                <ul class="mb-0">
+                  <li>Ekranların planlaşdırılması</li>
+                  <li>Sadə naviqasiya</li>
+                  <li>Yoxlama və düzəlişlər</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-md-4">
+          <article class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h3 class="h4">UI dizayn</h3>
+              <p class="card-text">Sadə və aydın interfeys.</p>
+              <button class="btn btn-outline-primary" type="button" data-bs-toggle="collapse"
+                data-bs-target="#details2" aria-expanded="false" aria-controls="details2">Ətraflı</button>
+              <div class="collapse mt-3" id="details2">
+                <ul class="mb-0">
+                  <li>Səhifə maketləri</li>
+                  <li>Rəng və şrift seçimi</li>
+                  <li>Mobil görünüş</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="bg-light py-5">
+      <div class="container">
+        <h2 class="text-center mb-4">Layihələrimiz</h2>
+        <div class="d-flex flex-wrap justify-content-center gap-3 mb-4">
+          <button class="btn btn-primary filter" type="button" data-type="all">Hamısı</button>
+          <button class="btn btn-outline-primary filter" type="button" data-type="web">Veb</button>
+          <button class="btn btn-outline-primary filter" type="button" data-type="mobile">Mobil</button>
+        </div>
+        <div class="row g-3" id="projectList">
+        <div class="col-12 col-md-4 project" data-type="web">
+          <article class="card h-100 shadow-sm">
+            <div class="card-body">
+              <span class="badge text-bg-success mb-2">Veb</span>
+              <h3 class="h4">Online mağaza</h3>
+              <p class="card-text">Məhsul kataloqu və sifariş forması.</p>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-md-4 project" data-type="web">
+          <article class="card h-100 shadow-sm">
+            <div class="card-body">
+              <span class="badge text-bg-success mb-2">Veb</span>
+              <h3 class="h4">Kurs portalı</h3>
+              <p class="card-text">Dərslərin siyahısı və qeydiyyat.</p>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-md-4 project" data-type="web">
+          <article class="card h-100 shadow-sm">
+            <div class="card-body">
+              <span class="badge text-bg-success mb-2">Veb</span>
+              <h3 class="h4">Şirkət saytı</h3>
+              <p class="card-text">Xidmətlər və əlaqə səhifəsi.</p>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-md-4 project" data-type="mobile">
+          <article class="card h-100 shadow-sm">
+            <div class="card-body">
+              <span class="badge text-bg-success mb-2">Mobil</span>
+              <h3 class="h4">Tapşırıq tətbiqi</h3>
+              <p class="card-text">Gündəlik işləri izləmək üçün.</p>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-md-4 project" data-type="mobile">
+          <article class="card h-100 shadow-sm">
+            <div class="card-body">
+              <span class="badge text-bg-success mb-2">Mobil</span>
+              <h3 class="h4">Çatdırılma tətbiqi</h3>
+              <p class="card-text">Sifarişi seçmək və izləmək üçün.</p>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-md-4 project" data-type="mobile">
+          <article class="card h-100 shadow-sm">
+            <div class="card-body">
+              <span class="badge text-bg-success mb-2">Mobil</span>
+              <h3 class="h4">Büdcə tətbiqi</h3>
+              <p class="card-text">Gəlir və xərclərin hesablanması.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <section id="process" class="container py-5">
+      <h2 class="text-center mb-4">Necə işləyirik</h2>
+      <div class="row g-3">
+        <div class="col-12 col-md-6 col-lg-3">
+          <article class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h3 class="h5">1. Söhbət</h3>
+              <p class="card-text">İdeyanızı və istəklərinizi dinləyirik.</p>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+          <article class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h3 class="h5">2. Dizayn</h3>
+              <p class="card-text">Səhifələrin görünüşünü hazırlayırıq.</p>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+          <article class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h3 class="h5">3. Kodlaşdırma</h3>
+              <p class="card-text">Dizaynı işlək məhsula çeviririk.</p>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+          <article class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h3 class="h5">4. Təhvil</h3>
+              <p class="card-text">Yoxlayırıq və sizə təqdim edirik.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="team" class="container py-5">
+      <h2 class="text-center mb-4">Komandamız</h2>
+      <div class="row g-3" id="teamList">
+        <div class="col-12 col-md-4">
+          <article class="card h-100 text-center shadow-sm">
+            <div class="card-body">
+              <div class="d-flex justify-content-center mb-3">
+                <img class="photo" src="ay.jpeg" alt="">
+              </div>
+              <h3 class="h5">Aydan Mammadguliyeva</h3>
+              <p class="text-secondary mb-0">Komanda üzvü</p>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-md-4">
+          <article class="card h-100 text-center shadow-sm">
+            <div class="card-body">
+              <div class="d-flex justify-content-center mb-3">
+                <img class="photo" src="fa.jpeg" alt="">
+              </div>
+              <h3 class="h5">Fatima Abdullazada</h3>
+              <p class="text-secondary mb-0">Komanda üzvü</p>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-md-4">
+          <article class="card h-100 text-center shadow-sm">
+            <div class="card-body">
+              <div class="d-flex justify-content-center mb-3">
+                <img class="photo" src="mu.jpeg" alt="">
+              </div>
+              <h3 class="h5">Muhammad Huseynzada</h3>
+              <p class="text-secondary mb-0">Komanda üzvü</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="prices" class="bg-light py-5">
+      <div class="container">
+        <h2 class="text-center mb-4">Qiymətlər</h2>
+        <table class="price-table w-100 bg-white text-center">
+          <thead>
+            <tr><th>Xidmət</th><th>Müddət</th><th>Qiymət</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Veb sayt</td><td>14 gün</td><td>500 AZN</td></tr>
+            <tr><td>Mobil tətbiq</td><td>30 gün</td><td>1200 AZN</td></tr>
+            <tr><td>UI dizayn</td><td>7 gün</td><td>300 AZN</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="faq" class="container pt-5">
+      <h2 class="text-center mb-4">Tez-tez verilən suallar</h2>
+        <div class="border rounded bg-white p-3 mb-3">
+          <button class="btn btn-outline-primary w-100" type="button" data-bs-toggle="collapse"
+            data-bs-target="#faq0" aria-expanded="false" aria-controls="faq0">Layihə nə qədər vaxt aparır?</button>
+          <div class="collapse mt-3" id="faq0">
+            <p class="mb-0">Xidmətdən asılı olaraq 7 gündən 30 günə qədər.</p>
+          </div>
+        </div>
+        <div class="border rounded bg-white p-3 mb-3">
+          <button class="btn btn-outline-primary w-100" type="button" data-bs-toggle="collapse"
+            data-bs-target="#faq1" aria-expanded="false" aria-controls="faq1">Sayt telefonda işləyəcək?</button>
+          <div class="collapse mt-3" id="faq1">
+            <p class="mb-0">Bəli, səhifələr ekran ölçüsünə uyğunlaşır.</p>
+          </div>
+        </div>
+        <div class="border rounded bg-white p-3 mb-3">
+          <button class="btn btn-outline-primary w-100" type="button" data-bs-toggle="collapse"
+            data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">Necə sifariş verim?</button>
+          <div class="collapse mt-3" id="faq2">
+            <p class="mb-0">Sifariş bölməsindəki formanı doldurun.</p>
+          </div>
+        </div>
+    </section>
+
+    <section id="order" class="container py-5">
+      <h2 class="text-center mb-4">Sifariş verin</h2>
+      <div class="row g-4">
+        <div class="col-12 col-lg-6">
+          <form id="orderForm" class="border rounded shadow-sm p-3">
+            <label for="name" class="form-label">Ad və soyad</label>
+            <input id="name" name="name" type="text" class="form-control mb-3" required>
+            <label for="email" class="form-label">Email</label>
+            <input id="email" name="email" type="email" class="form-control mb-3" required>
+            <label for="service" class="form-label">Xidmət</label>
+            <select id="service" name="service" class="form-control mb-3">
+              <option value="Veb sayt">Veb sayt</option>
+              <option value="Mobil tətbiq">Mobil tətbiq</option>
+              <option value="UI dizayn">UI dizayn</option>
+            </select>
+            <label for="note" class="form-label">Qeyd</label>
+            <textarea id="note" name="note" class="form-control mb-3" rows="3"></textarea>
+            <button class="btn btn-primary w-100" type="submit">Sifarişi göndər</button>
+            <p id="status" class="text-success fw-bold mt-3 mb-0"></p>
+          </form>
+        </div>
+        <div class="col-12 col-lg-6">
+          <h3 class="h4 mb-3">Sifarişlər (<span id="count">0</span>)</h3>
+          <ul id="orderList"></ul>
+          <p class="text-secondary">Sifarişin üzərinə klikləyin: hazır kimi işarələnəcək.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://code.jquery.com/jquery-4.1.0.min.js"></script>
+  <script src="database.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
